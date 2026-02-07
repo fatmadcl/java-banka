@@ -1,0 +1,4 @@
+tc;ad;soyad;sifre;iban;bakiye
+12345678901;Fatma;Dicle;1234;TR12345678;1000
+01234567891;Berra;Solak;4321;;2000
+TR8A61C323
